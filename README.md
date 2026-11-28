@@ -1,2 +1,8 @@
 # game-feedback-prompt-tool
-An AI prompt tool for sorting game community feedback, designed for game operation public opinion sorting.
+面向游戏运营场景设计的AI提示词方案，用于快速批量梳理社区玩家评论，自动归类反馈、区分有效建议与玩梗情绪内容，辅助运营快速抓取版本舆情，降低人工整理信息的成本。
+## 使用方式
+将V3提示词 + 玩家评论一起输入大模型，即可生成结构化舆情简报。
+## 版本迭代
+V1：基础汇总
+V2：增加反馈分类
+V3：适配二次元游戏术语，增加优先级判定
